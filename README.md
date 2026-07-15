@@ -1,20 +1,3 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>RCT Analysis Report</title>
-  <style>
-    body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; }
-    h1, h2, h3 { color: #2c3e50; }
-    table { border-collapse: collapse; width: 100%; margin: 20px 0; }
-    th, td { border: 1px solid #ddd; padding: 8px; text-align: center; }
-    th { background-color: #f4f4f4; }
-    .summary { background: #ecf0f1; padding: 15px; border-radius: 5px; }
-    img { max-width: 600px; display: block; margin: 20px auto; }
-  </style>
-</head>
-<body>
-
 <h1>Randomized Controlled Trial (RCT) Analysis Report</h1>
 <p><strong>Study Title:</strong> Comparative Effects of Drug A, Drug B, and Placebo on Cardiovascular Outcomes</p>
 <p><strong>Dataset Size:</strong> 1,000 participants</p>
